@@ -7,7 +7,7 @@ http://unicode.org/emoji/charts/full-emoji-list.html
 ## Glossary
 * character
 * glyph
-* glyphset
+* font
 
 ## UI description
 ### Voting page
